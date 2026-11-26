@@ -1,0 +1,6 @@
+# NanoShield UAE
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://www.nanoshielduae.com/sitemap.xml

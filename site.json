@@ -1,0 +1,42 @@
+{
+  "_readme": "SINGLE SOURCE OF TRUTH. Edit this file, then run: python3 build.py  — it regenerates every HTML page plus assets/js/config.js (used by the forms and WhatsApp links).",
+  "company": {
+    "name": "NanoShield UAE",
+    "legalName": "NanoShield UAE",
+    "tagline": "Clean. Restore. Protect.",
+    "domain": "https://www.nanoshielduae.com",
+    "email": "nanoshieldae@gmail.com",
+    "phone": "+971 52 120 2908",
+    "phoneHref": "+971521202908",
+    "whatsapp": "971521202908",
+    "whatsappMessage": "Hello NanoShield UAE, I am interested in your cleaning and nano-coating services. Please share more information.",
+    "addressLocality": "Abu Dhabi",
+    "addressRegion": "Abu Dhabi",
+    "addressCountry": "AE",
+    "hours": "Sat – Thu, 8:00 AM – 8:00 PM (GST)",
+    "serviceAreas": [
+      "Abu Dhabi",
+      "Dubai",
+      "Sharjah",
+      "Ajman",
+      "Ras Al Khaimah",
+      "Fujairah",
+      "Umm Al Quwain"
+    ],
+    "social": {
+      "instagram": "https://www.instagram.com/nanoshield.uae/",
+      "facebook": "https://www.facebook.com/profile.php?id=61597106423980",
+      "linkedin": "",
+      "tiktok": ""
+    }
+  },
+  "forms": {
+    "_note": "Paste your Web3Forms access key below to make every form deliver to the company inbox. Get one free at https://web3forms.com (it is a public form key, not a secret). Leave empty to keep the site in honest 'preview mode'.",
+    "web3formsKey": "",
+    "phpMailer": "api/send.php",
+    "hcaptchaSiteKey": "",
+    "_phpNote": "If you deploy on PHP hosting, set phpMailer to 'api/send.php' (the included mailer) and leave web3formsKey empty. Leave both empty on plain static hosting and the forms will honestly report that delivery is not configured yet.",
+    "sendCopyToCustomer": true
+  },
+  "testimonials": []
+}

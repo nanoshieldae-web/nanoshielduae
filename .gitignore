@@ -1,0 +1,27 @@
+# --- Secrets: never commit real credentials -------------------------------
+# Your SMTP password lives here. It must stay OUTSIDE the web root AND
+# outside git. Copy mail-config.example.php to mail-config.php on the host.
+mail-config.php
+.env
+.env.*
+*.pem
+*.key
+
+# --- Local / OS / editor noise -------------------------------------------
+.sudo_as_admin_successful
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+node_modules/
+.cache/
+.venv/
+venv/
+
+# --- QA scratch output ----------------------------------------------------
+/tmp/
+*.out
